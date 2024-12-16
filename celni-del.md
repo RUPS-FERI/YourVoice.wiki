@@ -32,7 +32,7 @@
 
 [3.4.1. ProtectedRoute.tsx](#341-protectedroutetsx)
 
-[3.4.2. Upravljanje Uporabniškega Stanja (UserContext.ts)](#342-upravljanje-uporabniškega-stanja-usercontexttes)
+[3.4.2. Upravljanje Uporabniškega Stanja (UserContext.ts)](#342-upravljanje-uporabniškega-stanja-usercontextts)
 
 [3.5. Uporabniška Izkušnja in varnost](#35-uporabniška-izkušnja-in-varnost)
 
