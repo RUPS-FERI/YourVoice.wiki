@@ -8,7 +8,7 @@
 
 ---
 
-### Vsebina
+## Vsebina
 
 [Opis projekta](opis-projekta)
 
